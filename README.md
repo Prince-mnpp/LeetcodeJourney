@@ -104,6 +104,7 @@ Collection of LeetCode solutions with optimized approaches and clean code.
 | [1260-shift-2d-grid](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1357-apply-discount-every-n-orders) |
 | [1463-cherry-pickup-ii](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1463-cherry-pickup-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1539-kth-missing-positive-number](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1539-kth-missing-positive-number) |
@@ -295,6 +296,7 @@ Collection of LeetCode solutions with optimized approaches and clean code.
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0740-delete-and-earn](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/0740-delete-and-earn) |
 | [1331-rank-transform-of-an-array](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -490,6 +492,7 @@ Collection of LeetCode solutions with optimized approaches and clean code.
 | [0155-min-stack](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/Prince-mnpp/LeetcodeJourney/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
